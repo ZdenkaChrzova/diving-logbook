@@ -1,15 +1,26 @@
 {
-  "version": "1.26.0",
+  "version": "1.26.1",
   "date": "2026-11-28",
-  "title": "CSV záloha databáze lokalit",
+  "title": "Přehlednější zálohy a přenos dat",
   "changes": [
-    "Export a import lokalit byl přesunut do Nastavení → Zálohy a přenos dat.",
-    "Databázi lokalit lze nově exportovat a importovat také ve formátu CSV pro úpravy v Excelu.",
-    "CSV používá UTF-8 a obsahuje SSI ID, název, zemi, oblast, souřadnice, poznámku a údaje o zdroji souřadnic.",
-    "Import CSV i JSON používá stejnou kontrolu nových, shodných, konfliktních a neplatných záznamů před zápisem.",
-    "Při importu se lokality nadále porovnávají podle SSI ID."
+    "Stránka Zálohy a přenos dat je nově rozdělena na JSON zálohu, Databázi ponorů a Databázi lokalit.",
+    "CSV část ponorů byla přejmenována na CSV tabulka ponorů a tlačítka na Exportovat CSV ponorů a Importovat CSV ponorů.",
+    "Samostatný JSON export a import lokalit byl odstraněn, protože lokality jsou součástí úplné JSON zálohy aplikace.",
+    "U lokalit zůstává samostatný export a import CSV pro úpravy v Excelu.",
+    "Tlačítka a importní prvky mají sjednocenou velikost a typ písma."
   ],
   "history": [
+    {
+      "version": "1.26.1",
+      "date": "2026-11-28",
+      "changes": [
+        "Stránka Zálohy a přenos dat je nově rozdělena na JSON zálohu, Databázi ponorů a Databázi lokalit.",
+        "CSV část ponorů byla přejmenována na CSV tabulka ponorů a tlačítka na Exportovat CSV ponorů a Importovat CSV ponorů.",
+        "Samostatný JSON export a import lokalit byl odstraněn, protože lokality jsou součástí úplné JSON zálohy aplikace.",
+        "U lokalit zůstává samostatný export a import CSV pro úpravy v Excelu.",
+        "Tlačítka a importní prvky mají sjednocenou velikost a typ písma."
+      ]
+    },
     {
       "version": "1.26.0",
       "date": "2026-11-28",
