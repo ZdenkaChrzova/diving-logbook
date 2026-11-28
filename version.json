@@ -1,15 +1,26 @@
 {
-  "version": "1.26.1",
+  "version": "1.26.2",
   "date": "2026-11-28",
-  "title": "Přehlednější zálohy a přenos dat",
+  "title": "Filtrování importu lokalit",
   "changes": [
-    "Stránka Zálohy a přenos dat je nově rozdělena na JSON zálohu, Databázi ponorů a Databázi lokalit.",
-    "CSV část ponorů byla přejmenována na CSV tabulka ponorů a tlačítka na Exportovat CSV ponorů a Importovat CSV ponorů.",
-    "Samostatný JSON export a import lokalit byl odstraněn, protože lokality jsou součástí úplné JSON zálohy aplikace.",
-    "U lokalit zůstává samostatný export a import CSV pro úpravy v Excelu.",
-    "Tlačítka a importní prvky mají sjednocenou velikost a typ písma."
+    "Do kontroly importu lokalit bylo přidáno vyhledávání podle názvu, oblasti, země a SSI ID.",
+    "Konflikty lze filtrovat podle rozhodnutí: Všechny, Ponechat současnou nebo Použít importovanou.",
+    "Zobrazuje se počet aktuálně zobrazených konfliktů z celkového počtu.",
+    "Volby u lokalit zůstávají zachované i při změně hledání nebo filtru.",
+    "Přidáno tlačítko Vymazat hledání."
   ],
   "history": [
+    {
+      "version": "1.26.2",
+      "date": "2026-11-28",
+      "changes": [
+        "Do kontroly importu lokalit bylo přidáno vyhledávání podle názvu, oblasti, země a SSI ID.",
+        "Konflikty lze filtrovat podle rozhodnutí: Všechny, Ponechat současnou nebo Použít importovanou.",
+        "Zobrazuje se počet aktuálně zobrazených konfliktů z celkového počtu.",
+        "Volby u lokalit zůstávají zachované i při změně hledání nebo filtru.",
+        "Přidáno tlačítko Vymazat hledání."
+      ]
+    },
     {
       "version": "1.26.1",
       "date": "2026-11-28",
