@@ -1,15 +1,22 @@
 {
-  "version": "1.24.0",
+  "version": "1.24.1",
   "date": "2026-11-28",
-  "title": "Kontrola kvality deníku",
+  "title": "Oprava kontroly kvality",
   "changes": [
-    "Přidána souhrnná Kontrola kvality deníku pro neúplné ponory, podezřelé hodnoty, neplatné vazby, lokality a zálohy.",
-    "Z výsledků lze otevřít konkrétní ponor, lokalitu nebo stránku záloh.",
-    "Neúplné ponory lze postupně opravovat pomocí zachovaného filtru a režimu Uložit a další.",
-    "Samostatný filtr Chybějící údaje byl z úvodní obrazovky skryt; jeho pracovní logika zůstává zachována v nové kontrole.",
-    "Kontrola žádná uložená data automaticky nemění."
+    "Opraveno otevření problematického ponoru přímo do editačního formuláře z Kontroly kvality deníku.",
+    "U podobně pojmenovaných lokalit se nyní zobrazují všechna nalezená SSI ID, oblasti, souřadnice a počty navázaných ponorů.",
+    "Rozdílné SSI lokality se označují jako podobně pojmenované, nikoli automaticky jako skutečné duplicity."
   ],
   "history": [
+    {
+      "version": "1.24.1",
+      "date": "2026-11-28",
+      "changes": [
+        "Opraveno otevření problematického ponoru přímo do editačního formuláře z Kontroly kvality deníku.",
+        "U podobně pojmenovaných lokalit se nyní zobrazují všechna nalezená SSI ID, oblasti, souřadnice a počty navázaných ponorů.",
+        "Rozdílné SSI lokality se označují jako podobně pojmenované, nikoli automaticky jako skutečné duplicity."
+      ]
+    },
     {
       "version": "1.24.0",
       "date": "2026-11-28",
