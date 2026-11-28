@@ -1,13 +1,22 @@
 {
-  "version": "1.24.1",
+  "version": "1.24.2",
   "date": "2026-11-28",
-  "title": "Oprava kontroly kvality",
+  "title": "Přesnější kontrola duplicit lokalit",
   "changes": [
-    "Opraveno otevření problematického ponoru přímo do editačního formuláře z Kontroly kvality deníku.",
-    "U podobně pojmenovaných lokalit se nyní zobrazují všechna nalezená SSI ID, oblasti, souřadnice a počty navázaných ponorů.",
-    "Rozdílné SSI lokality se označují jako podobně pojmenované, nikoli automaticky jako skutečné duplicity."
+    "Odstraněno upozornění na duplicitu lokalit založené pouze na shodném názvu a zemi.",
+    "Kontrola nyní označí jako chybu pouze více záznamů se stejným platným SSI ID.",
+    "Různé lokality v jedné oblasti, například Block III, Block V nebo Coral Garden, už nejsou považovány za duplicity jen kvůli společnému názvu oblasti."
   ],
   "history": [
+    {
+      "version": "1.24.2",
+      "date": "2026-11-28",
+      "changes": [
+        "Odstraněno upozornění na duplicitu lokalit založené pouze na shodném názvu a zemi.",
+        "Kontrola nyní označí jako chybu pouze více záznamů se stejným platným SSI ID.",
+        "Různé lokality v jedné oblasti, například Block III, Block V nebo Coral Garden, už nejsou považovány za duplicity jen kvůli společnému názvu oblasti."
+      ]
+    },
     {
       "version": "1.24.1",
       "date": "2026-11-28",
