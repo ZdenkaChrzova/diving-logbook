@@ -1,13 +1,26 @@
 {
-  "version": "1.24.2",
+  "version": "1.25.0",
   "date": "2026-11-28",
-  "title": "Přesnější kontrola duplicit lokalit",
+  "title": "Export a import lokalit",
   "changes": [
-    "Odstraněno upozornění na duplicitu lokalit založené pouze na shodném názvu a zemi.",
-    "Kontrola nyní označí jako chybu pouze více záznamů se stejným platným SSI ID.",
-    "Různé lokality v jedné oblasti, například Block III, Block V nebo Coral Garden, už nejsou považovány za duplicity jen kvůli společnému názvu oblasti."
+    "Do Databáze lokalit byl přidán samostatný export a import lokalit ve formátu JSON.",
+    "Import před zápisem zobrazí počet nových, shodných, konfliktních a neplatných záznamů.",
+    "Lokality se při importu porovnávají podle SSI ID; shodné záznamy se nevytvářejí znovu.",
+    "U konfliktu lze pro každou lokalitu ponechat současnou nebo použít importovanou verzi.",
+    "Export lokalit neobsahuje ponory, buddies, profily ani fotografie."
   ],
   "history": [
+    {
+      "version": "1.25.0",
+      "date": "2026-11-28",
+      "changes": [
+        "Do Databáze lokalit byl přidán samostatný export a import lokalit ve formátu JSON.",
+        "Import před zápisem zobrazí počet nových, shodných, konfliktních a neplatných záznamů.",
+        "Lokality se při importu porovnávají podle SSI ID; shodné záznamy se nevytvářejí znovu.",
+        "U konfliktu lze pro každou lokalitu ponechat současnou nebo použít importovanou verzi.",
+        "Export lokalit neobsahuje ponory, buddies, profily ani fotografie."
+      ]
+    },
     {
       "version": "1.24.2",
       "date": "2026-11-28",

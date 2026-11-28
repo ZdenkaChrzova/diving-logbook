@@ -1,22 +1,22 @@
-const CACHE = "diving-logbook-v1.24.2";
+const CACHE = "diving-logbook-v1.25.0";
 const SHELL = [
   "./index.html",
-  "./styles.css?v=1.24.2",
-  "./storage.js?v=1.24.2",
-  "./app.js?v=1.24.2",
-  "./csv-import.js?v=1.24.2",
-  "./settings-data-layout.js?v=1.24.2",
-  "./service.js?v=1.24.2",
-  "./catalogs.js?v=1.24.2",
-  "./map-localities.js?v=1.24.2",
-  "./search-clear.js?v=1.24.2",
+  "./styles.css?v=1.25.0",
+  "./storage.js?v=1.25.0",
+  "./app.js?v=1.25.0",
+  "./csv-import.js?v=1.25.0",
+  "./settings-data-layout.js?v=1.25.0",
+  "./service.js?v=1.25.0",
+  "./catalogs.js?v=1.25.0",
+  "./map-localities.js?v=1.25.0",
+  "./search-clear.js?v=1.25.0",
   "./manifest.webmanifest",
   "./version.json"
 ];
 
 const ADDONS = [
-  '<script src="./csv-import.js?v=1.24.2"></script>',
-  '<script src="./settings-data-layout.js?v=1.24.2"></script>'
+  '<script src="./csv-import.js?v=1.25.0"></script>',
+  '<script src="./settings-data-layout.js?v=1.25.0"></script>'
 ];
 
 function withAddons(response) {
