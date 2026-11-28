@@ -1,15 +1,26 @@
 {
-  "version": "1.26.2",
+  "version": "1.26.3",
   "date": "2026-11-28",
-  "title": "Filtrování importu lokalit",
+  "title": "Přesné rozpoznání změn lokalit",
   "changes": [
-    "Do kontroly importu lokalit bylo přidáno vyhledávání podle názvu, oblasti, země a SSI ID.",
-    "Konflikty lze filtrovat podle rozhodnutí: Všechny, Ponechat současnou nebo Použít importovanou.",
-    "Zobrazuje se počet aktuálně zobrazených konfliktů z celkového počtu.",
-    "Volby u lokalit zůstávají zachované i při změně hledání nebo filtru.",
-    "Přidáno tlačítko Vymazat hledání."
+    "Shodné lokality se při importu automaticky přeskočí a nezobrazují se k ručnímu rozhodnutí.",
+    "Konflikt vzniká pouze při skutečné změně SSI ID, názvu, země, oblasti, souřadnic nebo poznámky.",
+    "Technické údaje o zdroji a času aktualizace souřadnic už samy nevytvářejí konflikt.",
+    "Před porovnáním se odstraní přebytečné mezery, sjednotí prázdné hodnoty a číselný formát souřadnic.",
+    "Pokud import neobsahuje skutečné konflikty, aplikace zobrazí informaci, že ruční rozhodnutí není potřeba."
   ],
   "history": [
+    {
+      "version": "1.26.3",
+      "date": "2026-11-28",
+      "changes": [
+        "Shodné lokality se při importu automaticky přeskočí a nezobrazují se k ručnímu rozhodnutí.",
+        "Konflikt vzniká pouze při skutečné změně SSI ID, názvu, země, oblasti, souřadnic nebo poznámky.",
+        "Technické údaje o zdroji a času aktualizace souřadnic už samy nevytvářejí konflikt.",
+        "Před porovnáním se odstraní přebytečné mezery, sjednotí prázdné hodnoty a číselný formát souřadnic.",
+        "Pokud import neobsahuje skutečné konflikty, aplikace zobrazí informaci, že ruční rozhodnutí není potřeba."
+      ]
+    },
     {
       "version": "1.26.2",
       "date": "2026-11-28",
