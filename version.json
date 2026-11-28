@@ -1,15 +1,26 @@
 {
-  "version": "1.25.0",
+  "version": "1.26.0",
   "date": "2026-11-28",
-  "title": "Export a import lokalit",
+  "title": "CSV záloha databáze lokalit",
   "changes": [
-    "Do Databáze lokalit byl přidán samostatný export a import lokalit ve formátu JSON.",
-    "Import před zápisem zobrazí počet nových, shodných, konfliktních a neplatných záznamů.",
-    "Lokality se při importu porovnávají podle SSI ID; shodné záznamy se nevytvářejí znovu.",
-    "U konfliktu lze pro každou lokalitu ponechat současnou nebo použít importovanou verzi.",
-    "Export lokalit neobsahuje ponory, buddies, profily ani fotografie."
+    "Export a import lokalit byl přesunut do Nastavení → Zálohy a přenos dat.",
+    "Databázi lokalit lze nově exportovat a importovat také ve formátu CSV pro úpravy v Excelu.",
+    "CSV používá UTF-8 a obsahuje SSI ID, název, zemi, oblast, souřadnice, poznámku a údaje o zdroji souřadnic.",
+    "Import CSV i JSON používá stejnou kontrolu nových, shodných, konfliktních a neplatných záznamů před zápisem.",
+    "Při importu se lokality nadále porovnávají podle SSI ID."
   ],
   "history": [
+    {
+      "version": "1.26.0",
+      "date": "2026-11-28",
+      "changes": [
+        "Export a import lokalit byl přesunut do Nastavení → Zálohy a přenos dat.",
+        "Databázi lokalit lze nově exportovat a importovat také ve formátu CSV pro úpravy v Excelu.",
+        "CSV používá UTF-8 a obsahuje SSI ID, název, zemi, oblast, souřadnice, poznámku a údaje o zdroji souřadnic.",
+        "Import CSV i JSON používá stejnou kontrolu nových, shodných, konfliktních a neplatných záznamů před zápisem.",
+        "Při importu se lokality nadále porovnávají podle SSI ID."
+      ]
+    },
     {
       "version": "1.25.0",
       "date": "2026-11-28",
