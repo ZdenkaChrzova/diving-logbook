@@ -255,3 +255,67 @@ body:has(#editView.active) .scroll-top-btn{bottom:calc(104px + env(safe-area-ins
 
 /* Search and decision filters for locality imports - v1.26.3 */
 .site-import-tools{margin:14px 0}.site-import-search-row{display:grid;grid-template-columns:1fr auto;gap:8px}.site-import-search-row input{min-width:0}.site-import-choice-filter{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.site-import-choice-filter button{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:8px 12px;font:inherit;font-size:.88rem;font-weight:700}.site-import-choice-filter button.active{background:var(--primary);border-color:var(--primary);color:#fff}.site-import-visible-count{margin:10px 0 0}@media(max-width:560px){.site-import-search-row{grid-template-columns:1fr}.site-import-choice-filter{display:grid;grid-template-columns:1fr}.site-import-choice-filter button{border-radius:12px;width:100%}}
+
+/* Navigation and profile sizing adjustment */
+#btnProfile{
+  flex:0 0 76px;
+  width:76px;
+  height:76px;
+  min-width:76px;
+  min-height:76px;
+}
+.profile-orb-avatar{font-size:1.2rem}
+.profile-orb-gear{
+  right:-3px;
+  bottom:-3px;
+  width:30px;
+  height:30px;
+  border-width:3px;
+  font-size:1rem;
+}
+.profile-photo-wrap{
+  width:106px;
+  height:106px;
+  flex:0 0 106px;
+}
+.profile-photo{font-size:1.7rem}
+.profile-camera{
+  right:-1px;
+  bottom:-1px;
+  width:36px;
+  height:36px;
+  border-width:3px;
+  font-size:1rem;
+}
+#profileView #profileSettings{
+  min-height:44px;
+  padding:0 4px 0 12px;
+  font-size:1.25rem;
+  line-height:1.2;
+  font-weight:800;
+}
+@media(max-width:520px){
+  #btnProfile{
+    flex-basis:72px;
+    width:72px;
+    height:72px;
+    min-width:72px;
+    min-height:72px;
+  }
+  .profile-orb-gear{
+    width:29px;
+    height:29px;
+    font-size:.96rem;
+  }
+  .profile-photo-wrap{
+    width:96px;
+    height:96px;
+    flex-basis:96px;
+  }
+  .profile-camera{
+    width:34px;
+    height:34px;
+    font-size:.95rem;
+  }
+  #profileView #profileSettings{font-size:1.25rem}
+}
